@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Klaudinni</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #000000, #2b0040);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Glow animation background */
+body::before {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: #7e22ce;
+    filter: blur(150px);
+    animation: moveGlow 6s infinite alternate;
+}
+
+@keyframes moveGlow {
+    0% { transform: translate(-100px, -100px); }
+    100% { transform: translate(200px, 200px); }
+}
+
+.container {
+    max-width: 400px;
+    z-index: 2;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+h1 {
+    font-size: 40px;
+    letter-spacing: 4px;
+    animation: glowText 2s infinite alternate;
+}
+
+@keyframes glowText {
+    from { text-shadow: 0 0 5px #7e22ce; }
+    to { text-shadow: 0 0 20px #c084fc; }
+}
+
+p {
+    margin: 20px 0;
+    color: #c084fc;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: white;
+    background: #7e22ce;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #a855f7;
+    transform: scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>KLAUDINNI</h1>
+    <p>Nos estamos remodelando ✨<br><br>
+    Próximamente estaremos de regreso 💜</p>
+
+    <p>Mientras tanto, puedes hacer tu pedido por WhatsApp</p>
+
+    <a class="btn" href="https://wa.me/5217713707386" target="_blank">
+        Pedir por WhatsApp
+    </a>
+</div>
+
+</body>
+</html>
